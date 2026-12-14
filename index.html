@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<title>Sét gọi tên – Ai trả bài?</title>
+<meta name="claude:search" content="Game sét gọi tên: nhập danh sách 1–50 người, các nhân vật chibi đi lại trên màn hình, bấm bắt đầu thì trời mưa, mọi người chạy toán loạn rồi 1–5 tia sét đánh ngẫu nhiên chọn người trả bài. Giao diện tối, hoạt hình canvas.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+<button id="toggle">☰ Menu</button>
+<button id="mute" title="Bật/tắt âm thanh">🔊</button>
+<div id="panel">
+  <h1>⚡ Gọi tên trả bài</h1>
+  <textarea id="names" placeholder="Mỗi dòng một tên (tối đa 50)">An
+Bình
+Chi
+Dũng
+Giang
+Hà
+Khoa
+Linh
+Minh
+Nam</textarea>
+  <div id="cnt"></div>
+  <div id="called" style="font-size:13px;margin-top:6px"></div>
+  <label>Chế độ
+    <select id="mode"><option value="set">⚡ Sét + Thầy Sang</option><option value="ufo">🛸 UFO bắt cóc</option><option value="meteor">☄️ Thiên thạch</option><option value="hole">🕳️ Hố tử thần</option></select>
+  </label>
+  <label>Số người bị gọi
+    <select id="bolts"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select>
+  </label>
+  <label>Loại người đã gọi khỏi danh sách <input type="checkbox" id="rm" checked></label>
+  <button id="go">⚡ BẮT ĐẦU</button>
+</div>
+<div id="res"></div>
+<script src="game.js"></script>
+</body>
+</html>
